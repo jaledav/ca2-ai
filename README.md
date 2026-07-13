@@ -4,7 +4,7 @@ Ca2 is sell-side intelligence for the voluntary carbon market. It helps carbon p
 
 **Live: [ca2-ai.com](https://www.ca2-ai.com)**
 
-> © 2026 Jack David. Ca2 is a private product, solo built at Peak3. This page describes it and links to the live app. The source code is not public.
+> © 2026 Jack David. Ca2 is a private product, built at Peak3. This page describes it and links to the live app.
 
 ## What it does
 
@@ -57,7 +57,7 @@ Ca2 was solo built: product strategy, data engineering, and the full agent syste
 
 **The model stays out of the ranking.** Buyers are scored against a project on an Eligibility, Activity, and Fit framework. Eligibility and activity run on deterministic rules over real transaction history. The language model handles the qualitative fit assessment and the written reasoning. The ranking itself is deterministic on purpose, so minor model noise cannot reshuffle a buyer list between runs. Trust in an AI product comes from it not changing its mind for no reason.
 
-**The data foundation is the moat.** Anyone can wrap an API. The hard part was turning 250k messy transaction records into a clean, entity-resolved buyer graph: resolving buyers against the GLEIF registry to get a legal entity, headquarters, and parent chain, then rolling subsidiaries up to their ultimate parent so the data is usable for real B2B sales. The intelligence of the product comes from that foundation far more than from any clever prompt.
+**The data foundation is the moat.** Anyone can wrap an API. The hard part was turning 250k messy transaction records into a clean, entity-resolved buyer graph: resolving buyers against the GLEIF registry to get a legal entity, headquarters, and parent chain, then rolling subsidiaries up to their ultimate parent so the data is usable for real B2B sales.
 
 ---
 
