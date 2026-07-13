@@ -12,7 +12,7 @@ The voluntary carbon market is a market where the sellers struggle to find the b
 
 Ca2 turns a carbon project into a living, ranked shortlist of likely buyers. You describe a project once. Ca2 generates a buyer shortlist immediately, explains why each buyer belongs on it, and then keeps re-running in the background as the market moves. It sits on a cleaned data foundation:
 
-- 250,000+ verified carbon offset transactions, resolved to roughly 11,800 corporate buyers
+- 250,000+ verified carbon offset transactions, resolved to more than 16,000 corporate buyers
 - 4,000+ corporate emissions targets, used as demand-pressure signals
 - Buyer-level signals such as Whale, Growing, In-Market, and SBTi commitment status
 
